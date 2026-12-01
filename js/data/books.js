@@ -26,12 +26,6 @@ const CATEGORIES = [
 ];
 
 const BOOKS = [
-    // Psychology
-    { title: 'Thinking, Fast and Slow', author: 'Daniel Kahneman', category: 'Psychology' },
-    { title: 'Predictably Irrational', author: 'Dan Ariely', category: 'Psychology' },
-    { title: 'Influence', author: 'Robert Cialdini', category: 'Psychology' },
-    { title: 'How to Win Friends and Influence People', author: 'Dale Carnegie', category: 'Psychology' },
-
     // Philosophy
     { title: 'Freedom from the Known', author: 'J. Krishnamurti', category: 'Philosophy' },
     { title: 'Meditations on First Philosophy', author: 'René Descartes', category: 'Philosophy' },
