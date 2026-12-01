@@ -3,3 +3,6 @@
 
 # Private notes, not part of the website
 job-search-strategy.md
+
+# Resume drafts; only the exported resume.pdf is published
+*.docx
